@@ -1,0 +1,13 @@
+Category,Activity,Unit,Emission_Factor (kg CO₂e/unit)
+Transport,Car ,km,0.192
+Transport,Bus,km,0.105
+Transport,Train,km,0.041
+Transport,Motorbike,km,0.103
+Transport,Flight (Short-haul),km,0.158
+Energy,Electricity (Grid),kWh,0.475
+Energy,LPG,litre,1.51
+Energy,Heating Oil,litre,2.68
+Waste,General Waste,kg,0.45
+Waste,Recyclable Waste,kg,0.05
+Digital,Internet Use (Streaming),hour,0.036
+Digital,Internet Use (Browsing),hour,0.006
